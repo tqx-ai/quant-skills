@@ -1,0 +1,77 @@
+{
+  "all-us": {
+    "market_data_row_count": 1680,
+    "symbol_count": 6,
+    "requested_counts": {
+      "alpha101": 101,
+      "alpha158": 158,
+      "alpha191": 191
+    },
+    "computed_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 186
+    },
+    "finite_factor_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 186
+    },
+    "all_missing": {
+      "alpha101": [],
+      "alpha158": [],
+      "alpha191": []
+    },
+    "skipped_count": 24
+  },
+  "all-hk": {
+    "market_data_row_count": 1680,
+    "symbol_count": 6,
+    "requested_counts": {
+      "alpha101": 101,
+      "alpha158": 158,
+      "alpha191": 191
+    },
+    "computed_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 186
+    },
+    "finite_factor_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 186
+    },
+    "all_missing": {
+      "alpha101": [],
+      "alpha158": [],
+      "alpha191": []
+    },
+    "skipped_count": 24
+  },
+  "us-with-benchmark": {
+    "market_data_row_count": 1680,
+    "symbol_count": 6,
+    "requested_counts": {
+      "alpha101": 101,
+      "alpha158": 158,
+      "alpha191": 191
+    },
+    "computed_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 189
+    },
+    "finite_factor_counts": {
+      "alpha101": 82,
+      "alpha158": 158,
+      "alpha191": 189
+    },
+    "all_missing": {
+      "alpha101": [],
+      "alpha158": [],
+      "alpha191": []
+    },
+    "skipped_count": 21
+  }
+}

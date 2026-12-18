@@ -1,0 +1,107 @@
+[
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_048",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_056",
+    "reason": "Market-cap formula is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_058",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_059",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_063",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_067",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_069",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_070",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_076",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_079",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_080",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_082",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_087",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_089",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_090",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_091",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_093",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_097",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha101",
+    "alpha_name": "alpha_100",
+    "reason": "Industry neutralization is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha191",
+    "alpha_name": "alpha_030",
+    "reason": "Fama-French regression is a stub in this engine"
+  },
+  {
+    "alpha_set": "alpha191",
+    "alpha_name": "alpha_149",
+    "reason": "Filtered benchmark regression is a stub in this engine"
+  }
+]

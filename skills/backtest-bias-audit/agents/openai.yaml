@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backtest Bias Lab"
+  short_description: "Explore timing, costs and selection in simulated backtests"
+  default_prompt: "Use $backtest-bias-audit to show how the training winner performed on unseen simulated data."

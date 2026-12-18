@@ -1,0 +1,4 @@
+[
+  {"name": "future_price", "expression": "rank(delay(close, -1))"},
+  {"name": "division_by_zero", "expression": "close / (high - high)"}
+]

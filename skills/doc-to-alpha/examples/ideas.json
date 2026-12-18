@@ -1,0 +1,14 @@
+[
+  {
+    "name": "volume_reversal",
+    "expression": "rank(-returns(close, 1)) * rank(volume / max(delay(adv(20), 1), 1))",
+    "rationale": "Favor larger declines on high volume relative to the previous rolling mean. The first windows use partial history.",
+    "evidence": "short-term reversal after a price decline on unusual volume"
+  },
+  {
+    "name": "momentum_5",
+    "expression": "rank(returns(close, 5))",
+    "rationale": "Rank stocks by their trailing five-day change.",
+    "evidence": "five-day momentum signal"
+  }
+]

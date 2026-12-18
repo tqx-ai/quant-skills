@@ -1,0 +1,2 @@
+Look for short-term reversal after a price decline on unusual volume.
+Compare that hypothesis with a separate five-day momentum signal.

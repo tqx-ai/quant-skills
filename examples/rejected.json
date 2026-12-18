@@ -1,0 +1,33 @@
+{
+  "passed": 0,
+  "failed": 2,
+  "results": [
+    {
+      "name": "future_price",
+      "expression": "rank(delay(close, -1))",
+      "ok": false,
+      "correction_hint": "delay needs a positive integer window (1–252). Negative lags use future data."
+    },
+    {
+      "name": "division_by_zero",
+      "expression": "close / (high - high)",
+      "ok": false,
+      "correction_hint": "Check denominators, domain, scale and available history."
+    }
+  ],
+  "scope": "Synthetic checks only. Qube compatibility and investment performance untested.",
+  "retry": [
+    {
+      "name": "future_price",
+      "expression": "rank(delay(close, -1))",
+      "ok": false,
+      "correction_hint": "delay needs a positive integer window (1–252). Negative lags use future data."
+    },
+    {
+      "name": "division_by_zero",
+      "expression": "close / (high - high)",
+      "ok": false,
+      "correction_hint": "Check denominators, domain, scale and available history."
+    }
+  ]
+}

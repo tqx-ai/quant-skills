@@ -1,0 +1,13 @@
+.venv/
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+outputs/
+.pytest_cache/
+*.egg-info/
+
+# Project-local agent copies made by the README setup
+/.agents/skills/
+/.claude/skills/

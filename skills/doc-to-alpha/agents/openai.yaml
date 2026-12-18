@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doc to Alpha"
+  short_description: "Turn research text into testable stock factors"
+  default_prompt: "Use $doc-to-alpha to turn this research note into formulas and validate them locally."

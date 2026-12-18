@@ -1,0 +1,3 @@
+-r skills/alpha-factor-library/requirements.txt
+-r skills/backtest-bias-audit/requirements.txt
+-r skills/doc-to-alpha/requirements.txt

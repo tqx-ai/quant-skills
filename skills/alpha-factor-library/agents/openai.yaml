@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alpha Factor Library"
+  short_description: "Compute classic factors from daily stock data"
+  default_prompt: "Use $alpha-factor-library to compute the sample factors and summarize coverage."

@@ -1,0 +1,49 @@
+{
+  "passed": 2,
+  "failed": 0,
+  "results": [
+    {
+      "name": "volume_reversal",
+      "expression": "rank(-returns(close, 1)) * rank(volume / max(delay(adv(20), 1), 1))",
+      "ok": true,
+      "rationale": "Favor larger declines on high volume relative to the previous rolling mean. The first windows use partial history.",
+      "evidence": "short-term reversal after a price decline on unusual volume",
+      "excerpt_found": true,
+      "finite": 145,
+      "shape": [
+        30,
+        5
+      ],
+      "prefix_dates": 24,
+      "qube_review": [
+        "DELAY fills missing history with zero in Qube.",
+        "RANK fills missing ranks with zero in Qube.",
+        "RETURNS may divide by zero during Qube warm-up."
+      ],
+      "unmapped": [
+        "adv",
+        "max"
+      ]
+    },
+    {
+      "name": "momentum_5",
+      "expression": "rank(returns(close, 5))",
+      "ok": true,
+      "rationale": "Rank stocks by their trailing five-day change.",
+      "evidence": "five-day momentum signal",
+      "excerpt_found": true,
+      "finite": 125,
+      "shape": [
+        30,
+        5
+      ],
+      "prefix_dates": 24,
+      "qube_review": [
+        "RANK fills missing ranks with zero in Qube.",
+        "RETURNS may divide by zero during Qube warm-up."
+      ],
+      "unmapped": []
+    }
+  ],
+  "scope": "Synthetic checks only. Qube compatibility and investment performance untested."
+}

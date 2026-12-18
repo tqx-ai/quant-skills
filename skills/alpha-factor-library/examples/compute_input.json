@@ -1,0 +1,7 @@
+{
+  "market_data_csv_path": "synthetic.csv",
+  "symbols": ["TESTA.US", "TESTB.US", "TESTC.US", "TESTD.US", "TESTE.US", "TESTF.US"],
+  "alpha_names": ["alpha101:alpha_001", "alpha101:alpha_002", "alpha158:alpha158.ma.p5", "alpha191:alpha_018"],
+  "n_jobs": 1,
+  "show_progress": false
+}
